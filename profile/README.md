@@ -29,6 +29,7 @@ Author diagrams as code with the DGMO language. Render to SVG/PNG. Use it in the
 | **Homebrew** | `brew install diagrammo/dgmo/dgmo` — [homebrew-dgmo](https://github.com/diagrammo/homebrew-dgmo) |
 | **Obsidian** | `.dgmo` blocks render in your notes — [obsidian-dgmo](https://github.com/diagrammo/obsidian-dgmo) |
 | **MCP** | Generate and render diagrams from Claude, Cursor, Windsurf — [dgmo-mcp](https://github.com/diagrammo/dgmo-mcp) |
+| **Claude Code** | `/plugin marketplace add diagrammo/skills` then `/plugin install diagrammo@diagrammo` — diagram skills and the dgmo MCP server — [skills](https://github.com/diagrammo/skills) |
 | **Astro** | Render diagram blocks at build time — [astro-dgmo](https://github.com/diagrammo/astro-dgmo) |
 | **Docusaurus** | Render diagram blocks at build time — [docusaurus-plugin-dgmo](https://github.com/diagrammo/docusaurus-plugin-dgmo) |
 | **Fumadocs** | Next.js app router, rendered at build time — [fumadocs-dgmo](https://github.com/diagrammo/fumadocs-dgmo) |
